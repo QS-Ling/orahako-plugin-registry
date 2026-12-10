@@ -12,7 +12,7 @@
   "trust": "verified",
   "versions": [
     {
-      "version": "1.2.0",
+      "version": "1.0.0",
       "apiVersion": 1,
       "minAppVersion": "0.15.0-canary.24",
       "inject": [
@@ -25,12 +25,12 @@
         "web",
         "android"
       ],
-      "zipUrl": "https://orahako-cdn.uwen.me/plugins/community.appearance-library/1.2.0.zip",
-      "sha256": "da984f0e264a35009e16d0520cc5ef5d2d5a0bbae230c373105b06fef4c7b4da",
+      "zipUrl": "https://orahako-cdn.uwen.me/plugins/community.appearance-library/1.0.0.zip",
+      "sha256": "6e9494d4477fcaeb5a80b31fa20579d63754f4d263b9ede4c92471fcbe8113cb",
       "size": 6750,
-      "publishedAt": "2026-12-10T05:56:47Z",
+      "publishedAt": "2026-12-10T06:16:26Z",
       "changelog": "首次收录。按插件集中切换皮肤和外壳，支持恢复默认及管理已安装的外观包。",
-      "sourceRef": "334a546cfee9ae336cbd4df458aa482ef096f896"
+      "sourceRef": "474a3c6a25fd12bf7c4ff4d3f23b72b2494c7aba"
     }
   ]
 }
